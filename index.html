@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bagi Kelompok Kelas</title>
+<style>
+*{box-sizing:border-box}body{font:1rem/1.6 "DM Sans",system-ui,sans-serif;color:#222e31;background:#faf8ef;margin:0}main{max-width:54rem;margin:auto;padding:clamp(1rem,4vw,3rem)}h1{font:700 clamp(2.4rem,8vw,4rem)/1.1 Georgia,serif;margin:.4em 0}label{display:block;font-weight:700;margin-top:1rem}textarea,input,button{font:inherit;padding:.6rem;border:1px solid #53645b;border-radius:.4rem}textarea{width:100%;min-height:11rem}input{width:6rem}button{background:#184e41;color:white;cursor:pointer;margin:.5rem 0}section{background:white;border-left:4px solid #df9e40;padding:.5rem 1rem;margin:1rem 0;break-inside:avoid}h2{margin:.4rem 0}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #2779bc} @media print{form,button,main>p{display:none}body{background:white}}
+</style></head><body><main><h1>Bagi Kelompok Kelas</h1><p>Acak daftar siswa menjadi kelompok dengan selisih ukuran paling banyak satu orang. Nama diproses di perangkat ini.</p>
+<form id="form"><label for="names">Nama siswa</label><small id="hint">Tulis satu siswa per baris. Untuk siswa bernama sama, tambahkan inisial agar mudah dibedakan.</small><textarea id="names" aria-describedby="hint" required></textarea><label for="count">Jumlah kelompok</label><input type="number" min="1" step="1" id="count" value="4" required> <button>Acak kelompok</button></form>
+<p role="status" id="status"></p><div id="result"></div><button type="button" id="print" hidden>Cetak atau simpan PDF</button></main>
+<script src="app.js"></script></body></html>
